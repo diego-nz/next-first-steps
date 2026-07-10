@@ -3,7 +3,8 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Pricing page",
-  description: "Description of about oage"
+  description: "Description of about page",
+  keywords: ['About Page', 'Diego', 'information'],
 };
 
 export default function GeneralLayout({
